@@ -1,1 +1,1 @@
-﻿router_directories()
+﻿add_subdirectories()

@@ -1,13 +1,13 @@
 ﻿cmake_minimum_required(VERSION 3.10)
-
 cmake_path(APPEND CMAKE_APPEND_MODULE ${CMAKE_SOURCE_DIR} cmake_module)
 list(APPEND CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} ${CMAKE_APPEND_MODULE})
-
 cmake_path(GET CMAKE_CURRENT_LIST_DIR FILENAME PROJ)
 project(${PROJ})
-
+enable_testing()
+include(CPack)
 include(router)
-if(MINGW)
-    add_link_options(-static)
+if(MSVC)
+    add_compile_options(/utf-8)
+else()
 endif()
-router_directories()
+add_subdirectories()
