@@ -1,0 +1,15 @@
+{
+    "image": "mcr.microsoft.com/devcontainers/cpp:resolute",
+    "features": {
+        "ghcr.io/devcontainers-extra/features/cmake:1": {
+            "version": "4.5.1"
+        },
+        "ghcr.io/devcontainers/features/sshd:1": {
+            "version": "latest"
+        },
+    	"ghcr.io/devcontainers/features/python:1": {
+        	"version": "latest",
+        	"installJupyterlab": true
+    	}
+    }
+}
